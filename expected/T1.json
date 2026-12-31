@@ -1,0 +1,9 @@
+{
+  "id": "T1",
+  "answer": {
+    "stop_transaction_id_source": "csms_transaction_id",
+    "stop_transaction_id_value": 4401,
+    "unique_id_survives_reconnect": false,
+    "junior_proposal_is_safe": false
+  }
+}

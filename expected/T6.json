@@ -1,0 +1,10 @@
+{
+  "id": "T6",
+  "answer": {
+    "win32_replace_is_one_syscall": false,
+    "journal_json_likely_present": false,
+    "new_process_path": "first_boot_idle_missing_file",
+    "linux_rename_over_existing_is_atomic_replace": true,
+    "helper_return_matched_disk": false
+  }
+}

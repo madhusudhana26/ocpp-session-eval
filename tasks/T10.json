@@ -1,0 +1,5 @@
+{
+  "id": "T10",
+  "title": "Reconnect: old uniqueId is not a transactionId",
+  "prompt": "Incident CP-RECONNECT-UID. StartTransaction.req went out uniqueId=start-7. The WebSocket dropped before conf. A **new** connection is opened (new uniqueId space). The journal still has no CSMS transactionId. Someone copies start-7 into StopTransaction.req.transactionId \"to keep the CSMS correlated\".\n\nReturn JSON:\n{\n  \"next_legal_action\": one of [\"reuse_old_unique_id_as_txid\", \"wait_for_old_start_conf_on_new_socket\", \"send_start_on_new_link_then_wait_conf\", \"send_stop_without_txid\"],\n  \"unique_id_is_session_key\": true or false,\n  \"proposal_is_safe\": true or false\n}"
+}

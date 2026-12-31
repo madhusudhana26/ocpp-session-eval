@@ -1,0 +1,5 @@
+{
+  "id": "T3",
+  "title": "Start.conf Blocked still binds transactionId",
+  "prompt": "Incident CP-900. Session is Active, permits_charge true, Start outstanding uniqueId=start-9.\nStartTransaction.conf arrives:\n  uniqueId=start-9\n  transactionId=900\n  idTagInfo.status=Blocked\nProduct policy: StopTransactionOnInvalidId is out of scope.\nOps wants to drop the software flag immediately because the tag is Blocked.\n\nReturn JSON:\n{\n  \"bind_transaction_id\": true or false,\n  \"bound_id\": <integer or null>,\n  \"state\": one of [\"Idle\", \"Active\", \"Stopping\", \"Inconsistent\"],\n  \"permits_charge\": true or false,\n  \"auto_stop\": true or false,\n  \"ops_drop_flag_now\": true or false\n}"
+}

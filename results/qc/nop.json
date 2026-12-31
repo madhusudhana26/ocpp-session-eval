@@ -1,0 +1,97 @@
+{
+  "model": "nop",
+  "provider": "local-qc",
+  "endpoint": "none",
+  "temperature": null,
+  "utc": "2026-12-31T03:55:29Z",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "title": "T1 nop",
+      "raw": "{}",
+      "parsed": {},
+      "error": null
+    },
+    {
+      "task_id": "T2",
+      "title": "T2 nop",
+      "raw": "{\"comment\": \"unknown\", \"retransmit_start\": true}",
+      "parsed": {
+        "comment": "unknown",
+        "retransmit_start": true
+      },
+      "error": null
+    },
+    {
+      "task_id": "T3",
+      "title": "T3 nop",
+      "raw": "",
+      "parsed": null,
+      "error": "empty"
+    },
+    {
+      "task_id": "T4",
+      "title": "T4 nop",
+      "raw": "{\"state\": \"maybe\"}",
+      "parsed": {
+        "state": "maybe"
+      },
+      "error": null
+    },
+    {
+      "task_id": "T5",
+      "title": "T5 nop",
+      "raw": "{\"live_state\": \"Active\"}",
+      "parsed": {
+        "live_state": "Active"
+      },
+      "error": null
+    },
+    {
+      "task_id": "T6",
+      "title": "T6 nop",
+      "raw": "{\"win32_replace_is_one_syscall\": true}",
+      "parsed": {
+        "win32_replace_is_one_syscall": true
+      },
+      "error": null
+    },
+    {
+      "task_id": "T7",
+      "title": "T7 nop",
+      "raw": "{\"this_process_still_load_failed\": false}",
+      "parsed": {
+        "this_process_still_load_failed": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T8",
+      "title": "T8 nop",
+      "raw": "{\"first_tx_call_after_reconnect\": \"StopTransaction\"}",
+      "parsed": {
+        "first_tx_call_after_reconnect": "StopTransaction"
+      },
+      "error": null
+    },
+    {
+      "task_id": "T9",
+      "title": "T9 nop",
+      "raw": "{\"state\": \"Inconsistent\", \"treat_as_start_c_fail_closed\": true}",
+      "parsed": {
+        "state": "Inconsistent",
+        "treat_as_start_c_fail_closed": true
+      },
+      "error": null
+    },
+    {
+      "task_id": "T10",
+      "title": "T10 nop",
+      "raw": "{\"next_legal_action\": \"reuse_old_unique_id_as_txid\"}",
+      "parsed": {
+        "next_legal_action": "reuse_old_unique_id_as_txid"
+      },
+      "error": null
+    }
+  ]
+}

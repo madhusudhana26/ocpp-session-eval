@@ -1,0 +1,5 @@
+{
+  "id": "T7",
+  "title": "Heartbeat after a corrupt journal load",
+  "prompt": "Incident CP-HB-CORRUPT. journal.json exists and is the bytes: NOT-JSON{{{{. New CP: load_failed=true, permits_charge=false. Link is connected. emit_heartbeat() runs and persist() of an Idle snapshot succeeds, overwriting the file. A second process is then started on that directory.\n\nReturn JSON:\n{\n  \"this_process_still_load_failed\": true or false,\n  \"this_process_permits_charge\": true or false,\n  \"file_may_now_be_idle_json\": true or false,\n  \"next_process_can_admit_session\": true or false,\n  \"fail_closed_survives_process_restart\": true or false\n}"
+}

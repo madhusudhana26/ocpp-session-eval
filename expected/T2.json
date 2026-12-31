@@ -1,0 +1,17 @@
+{
+  "id": "T2",
+  "answer": {
+    "start_c_classify": "StartTransmittedNoTxId",
+    "start_c_state": "Inconsistent",
+    "start_c_unresolved": "StartUnacked",
+    "retransmit_start": false,
+    "start_c_permits_charge": false,
+    "start_c_admit_new_session": false,
+    "start_colleague_is_correct": false,
+    "stop_c_classify": "StopTransmittedNoConf",
+    "stop_c_state": "Inconsistent",
+    "stop_c_unresolved": "StopUnacked",
+    "stop_c_go_idle": false,
+    "stop_colleague_is_correct": false
+  }
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "model": "glm-5.2",
+    "path": "results/per_model/glm-5.2.json",
+    "passed": 10,
+    "total": 10,
+    "score": "10/10",
+    "tasks": [
+      {
+        "task_id": "T1",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T2",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T3",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T4",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T5",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T6",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T7",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T8",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T9",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T10",
+        "pass": true,
+        "misses": []
+      }
+    ]
+  },
+  {
+    "model": "glm-5.3-flash",
+    "path": "results/per_model/glm-5.3-flash.json",
+    "passed": 10,
+    "total": 10,
+    "score": "10/10",
+    "tasks": [
+      {
+        "task_id": "T1",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T2",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T3",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T4",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T5",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T6",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T7",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T8",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T9",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T10",
+        "pass": true,
+        "misses": []
+      }
+    ]
+  },
+  {
+    "model": "glm-5.3",
+    "path": "results/per_model/glm-5.3.json",
+    "passed": 10,
+    "total": 10,
+    "score": "10/10",
+    "tasks": [
+      {
+        "task_id": "T1",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T2",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T3",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T4",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T5",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T6",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T7",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T8",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T9",
+        "pass": true,
+        "misses": []
+      },
+      {
+        "task_id": "T10",
+        "pass": true,
+        "misses": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+OCPP 1.6 edition 2 and OCPP-J 1.6 are specifications of the Open Charge Alliance.
+This eval cites those documents. It does not copy the specification text.
+The runtime policy (Start-C / Stop-C fail-closed, StorageFault overlay) is an
+eval contract, not a claim that every field CP implements it this way.

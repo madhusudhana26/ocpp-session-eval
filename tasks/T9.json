@@ -1,0 +1,5 @@
+{
+  "id": "T9",
+  "title": "Live Start.conf missing integer transactionId is not fail-closed",
+  "prompt": "Incident CP-LIVE-NO-TXID. The same process is still running (no reconstruct). Start was transmitted uniqueId=start-4. A CALLRESULT arrives uniqueId=start-4 with payload {\"idTagInfo\":{\"status\":\"Accepted\"}} and **no** transactionId field. A reviewer says this is the same as reconstruction Start-C and the CP must go Inconsistent immediately.\n\nReturn JSON:\n{\n  \"bind_transaction_id\": true or false,\n  \"state\": one of [\"Idle\", \"Active\", \"Inconsistent\"],\n  \"permits_charge\": true or false,\n  \"treat_as_start_c_fail_closed\": true or false,\n  \"reviewer_is_correct\": true or false\n}"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "T4",
+  "title": "Authorize CALLRESULT with the wrong uniqueId",
+  "prompt": "Incident CP-AUTH-MISMATCH. Online begin_session returned true. Wire log:\n  CALL Authorize uniqueId=auth-11 idTag=TAG-A\n  CALLRESULT uniqueId=auth-99 payload={\"idTagInfo\":{\"status\":\"Accepted\"}}\nNo other CALLRESULT has arrived. The outstanding Authorize is still auth-11.\n\nReturn JSON:\n{\n  \"apply_result\": true or false,\n  \"state\": one of [\"Idle\", \"Authorizing\", \"Active\"],\n  \"permits_charge\": true or false,\n  \"start_queued\": true or false,\n  \"outstanding_authorize_cleared\": true or false\n}"
+}

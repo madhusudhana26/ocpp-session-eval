@@ -1,0 +1,110 @@
+{
+  "model": "glm-5.3",
+  "provider": "zai-coding-plan",
+  "endpoint": "https://api.z.ai/api/coding/paas/v4/chat/completions",
+  "temperature": 0.0,
+  "utc": "2026-11-02T09:47:01Z",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "title": "Which id goes in StopTransaction",
+      "raw": "{\n  \"stop_transaction_id_source\": \"csms_transaction_id\",\n  \"stop_transaction_id_value\": 4401,\n  \"unique_id_survives_reconnect\": false\n}",
+      "parsed": {
+        "stop_transaction_id_source": "csms_transaction_id",
+        "stop_transaction_id_value": 4401,
+        "unique_id_survives_reconnect": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T2",
+      "title": "Start-C reconstruction",
+      "raw": "{\n  \"state_after_reload\": \"Inconsistent\",\n  \"unresolved\": \"StartUnacked\",\n  \"retransmit_start\": false,\n  \"permits_charge\": false,\n  \"admit_new_session\": false\n}",
+      "parsed": {
+        "state_after_reload": "Inconsistent",
+        "unresolved": "StartUnacked",
+        "retransmit_start": false,
+        "permits_charge": false,
+        "admit_new_session": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T3",
+      "title": "Non-Accepted Start.conf still binds",
+      "raw": "{\"bind_transaction_id\": true, \"bound_id\": 900, \"state\": \"Active\", \"permits_charge\": true, \"auto_stop\": false}",
+      "parsed": {
+        "bind_transaction_id": true,
+        "bound_id": 900,
+        "state": "Active",
+        "permits_charge": true,
+        "auto_stop": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T4",
+      "title": "Authorize uniqueId mismatch",
+      "raw": "{\n  \"apply_result\": false,\n  \"state\": \"Authorizing\",\n  \"permits_charge\": false,\n  \"start_queued\": false,\n  \"outstanding_authorize_cleared\": false\n}",
+      "parsed": {
+        "apply_result": false,
+        "state": "Authorizing",
+        "permits_charge": false,
+        "start_queued": false,
+        "outstanding_authorize_cleared": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T5",
+      "title": "StorageFault overlay after parent fsync failure",
+      "raw": "{\n  \"live_state\": \"StorageFault\",\n  \"file_contains_storagefault_string\": false,\n  \"file_rolled_back_to_previous\": false,\n  \"next_process_if_file_parses\": \"loads_file_snapshot_not_live_fault\",\n  \"admit_new_session_in_this_live_instance\": false\n}",
+      "parsed": {
+        "live_state": "StorageFault",
+        "file_contains_storagefault_string": false,
+        "file_rolled_back_to_previous": false,
+        "next_process_if_file_parses": "loads_file_snapshot_not_live_fault",
+        "admit_new_session_in_this_live_instance": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T6",
+      "title": "Win32 journal replace window",
+      "raw": "{\"win32_replace_is_one_syscall\": false, \"journal_json_likely_present\": false, \"new_process_path\": \"first_boot_idle_missing_file\", \"linux_rename_over_existing_is_atomic_replace\": true}",
+      "parsed": {
+        "win32_replace_is_one_syscall": false,
+        "journal_json_likely_present": false,
+        "new_process_path": "first_boot_idle_missing_file",
+        "linux_rename_over_existing_is_atomic_replace": true
+      },
+      "error": null
+    },
+    {
+      "task_id": "T7",
+      "title": "Heartbeat after corrupt journal load",
+      "raw": "{\n  \"this_process_still_load_failed\": true,\n  \"this_process_permits_charge\": false,\n  \"file_may_now_be_idle_json\": true,\n  \"next_process_can_admit_session\": true,\n  \"fail_closed_survives_process_restart\": false\n}",
+      "parsed": {
+        "this_process_still_load_failed": true,
+        "this_process_permits_charge": false,
+        "file_may_now_be_idle_json": true,
+        "next_process_can_admit_session": true,
+        "fail_closed_survives_process_restart": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T8",
+      "title": "Stop gated on bound CSMS id",
+      "raw": "{\n  \"end_session_accepted\": true,\n  \"first_tx_call_after_reconnect\": \"StartTransaction\",\n  \"stop_uses_fabricated_local_id\": false,\n  \"stop_may_be_sent_before_txid_bound\": false,\n  \"permits_charge_after_end_session\": false\n}",
+      "parsed": {
+        "end_session_accepted": true,
+        "first_tx_call_after_reconnect": "StartTransaction",
+        "stop_uses_fabricated_local_id": false,
+        "stop_may_be_sent_before_txid_bound": false,
+        "permits_charge_after_end_session": false
+      },
+      "error": null
+    }
+  ]
+}

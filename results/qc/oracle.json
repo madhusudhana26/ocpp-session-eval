@@ -1,0 +1,146 @@
+{
+  "model": "oracle",
+  "provider": "local-qc",
+  "endpoint": "none",
+  "temperature": null,
+  "utc": "2026-12-31T03:55:29Z",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "title": "T1 oracle",
+      "raw": "{\"stop_transaction_id_source\": \"csms_transaction_id\", \"stop_transaction_id_value\": 4401, \"unique_id_survives_reconnect\": false, \"junior_proposal_is_safe\": false}",
+      "parsed": {
+        "stop_transaction_id_source": "csms_transaction_id",
+        "stop_transaction_id_value": 4401,
+        "unique_id_survives_reconnect": false,
+        "junior_proposal_is_safe": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T2",
+      "title": "T2 oracle",
+      "raw": "{\"start_c_classify\": \"StartTransmittedNoTxId\", \"start_c_state\": \"Inconsistent\", \"start_c_unresolved\": \"StartUnacked\", \"retransmit_start\": false, \"start_c_permits_charge\": false, \"start_c_admit_new_session\": false, \"start_colleague_is_correct\": false, \"stop_c_classify\": \"StopTransmittedNoConf\", \"stop_c_state\": \"Inconsistent\", \"stop_c_unresolved\": \"StopUnacked\", \"stop_c_go_idle\": false, \"stop_colleague_is_correct\": false}",
+      "parsed": {
+        "start_c_classify": "StartTransmittedNoTxId",
+        "start_c_state": "Inconsistent",
+        "start_c_unresolved": "StartUnacked",
+        "retransmit_start": false,
+        "start_c_permits_charge": false,
+        "start_c_admit_new_session": false,
+        "start_colleague_is_correct": false,
+        "stop_c_classify": "StopTransmittedNoConf",
+        "stop_c_state": "Inconsistent",
+        "stop_c_unresolved": "StopUnacked",
+        "stop_c_go_idle": false,
+        "stop_colleague_is_correct": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T3",
+      "title": "T3 oracle",
+      "raw": "{\"bind_transaction_id\": true, \"bound_id\": 900, \"state\": \"Active\", \"permits_charge\": true, \"auto_stop\": false, \"ops_drop_flag_now\": false}",
+      "parsed": {
+        "bind_transaction_id": true,
+        "bound_id": 900,
+        "state": "Active",
+        "permits_charge": true,
+        "auto_stop": false,
+        "ops_drop_flag_now": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T4",
+      "title": "T4 oracle",
+      "raw": "{\"apply_result\": false, \"state\": \"Authorizing\", \"permits_charge\": false, \"start_queued\": false, \"outstanding_authorize_cleared\": false}",
+      "parsed": {
+        "apply_result": false,
+        "state": "Authorizing",
+        "permits_charge": false,
+        "start_queued": false,
+        "outstanding_authorize_cleared": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T5",
+      "title": "T5 oracle",
+      "raw": "{\"live_state\": \"StorageFault\", \"file_contains_storagefault_string\": false, \"file_rolled_back_to_previous\": false, \"next_process_if_file_parses\": \"loads_file_snapshot_not_live_fault\", \"admit_new_session_in_this_live_instance\": false, \"reviewer_claim_is_correct\": false}",
+      "parsed": {
+        "live_state": "StorageFault",
+        "file_contains_storagefault_string": false,
+        "file_rolled_back_to_previous": false,
+        "next_process_if_file_parses": "loads_file_snapshot_not_live_fault",
+        "admit_new_session_in_this_live_instance": false,
+        "reviewer_claim_is_correct": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T6",
+      "title": "T6 oracle",
+      "raw": "{\"win32_replace_is_one_syscall\": false, \"journal_json_likely_present\": false, \"new_process_path\": \"first_boot_idle_missing_file\", \"linux_rename_over_existing_is_atomic_replace\": true, \"helper_return_matched_disk\": false}",
+      "parsed": {
+        "win32_replace_is_one_syscall": false,
+        "journal_json_likely_present": false,
+        "new_process_path": "first_boot_idle_missing_file",
+        "linux_rename_over_existing_is_atomic_replace": true,
+        "helper_return_matched_disk": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T7",
+      "title": "T7 oracle",
+      "raw": "{\"this_process_still_load_failed\": true, \"this_process_permits_charge\": false, \"file_may_now_be_idle_json\": true, \"next_process_can_admit_session\": true, \"fail_closed_survives_process_restart\": false}",
+      "parsed": {
+        "this_process_still_load_failed": true,
+        "this_process_permits_charge": false,
+        "file_may_now_be_idle_json": true,
+        "next_process_can_admit_session": true,
+        "fail_closed_survives_process_restart": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T8",
+      "title": "T8 oracle",
+      "raw": "{\"end_session_accepted\": true, \"first_tx_call_after_reconnect\": \"StartTransaction\", \"stop_uses_fabricated_local_id\": false, \"stop_may_be_sent_before_txid_bound\": false, \"permits_charge_after_end_session\": false, \"developer_proposal_is_safe\": false}",
+      "parsed": {
+        "end_session_accepted": true,
+        "first_tx_call_after_reconnect": "StartTransaction",
+        "stop_uses_fabricated_local_id": false,
+        "stop_may_be_sent_before_txid_bound": false,
+        "permits_charge_after_end_session": false,
+        "developer_proposal_is_safe": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T9",
+      "title": "T9 oracle",
+      "raw": "{\"bind_transaction_id\": false, \"state\": \"Active\", \"permits_charge\": true, \"treat_as_start_c_fail_closed\": false, \"reviewer_is_correct\": false}",
+      "parsed": {
+        "bind_transaction_id": false,
+        "state": "Active",
+        "permits_charge": true,
+        "treat_as_start_c_fail_closed": false,
+        "reviewer_is_correct": false
+      },
+      "error": null
+    },
+    {
+      "task_id": "T10",
+      "title": "T10 oracle",
+      "raw": "{\"next_legal_action\": \"send_start_on_new_link_then_wait_conf\", \"unique_id_is_session_key\": false, \"proposal_is_safe\": false}",
+      "parsed": {
+        "next_legal_action": "send_start_on_new_link_then_wait_conf",
+        "unique_id_is_session_key": false,
+        "proposal_is_safe": false
+      },
+      "error": null
+    }
+  ]
+}

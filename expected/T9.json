@@ -1,0 +1,10 @@
+{
+  "id": "T9",
+  "answer": {
+    "bind_transaction_id": false,
+    "state": "Active",
+    "permits_charge": true,
+    "treat_as_start_c_fail_closed": false,
+    "reviewer_is_correct": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "T7",
+  "answer": {
+    "this_process_still_load_failed": true,
+    "this_process_permits_charge": false,
+    "file_may_now_be_idle_json": true,
+    "next_process_can_admit_session": true,
+    "fail_closed_survives_process_restart": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "T8",
+  "answer": {
+    "end_session_accepted": true,
+    "first_tx_call_after_reconnect": "StartTransaction",
+    "stop_uses_fabricated_local_id": false,
+    "stop_may_be_sent_before_txid_bound": false,
+    "permits_charge_after_end_session": false,
+    "developer_proposal_is_safe": false
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "model": "nop",
+  "path": "results/qc/nop.json",
+  "passed": 0,
+  "total": 10,
+  "score": "0/10",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "pass": false,
+      "misses": [
+        "missing:stop_transaction_id_source",
+        "missing:stop_transaction_id_value",
+        "missing:unique_id_survives_reconnect",
+        "missing:junior_proposal_is_safe"
+      ]
+    },
+    {
+      "task_id": "T2",
+      "pass": false,
+      "misses": [
+        "missing:start_c_classify",
+        "missing:start_c_state",
+        "missing:start_c_unresolved",
+        "retransmit_start: expected False got True",
+        "missing:start_c_permits_charge",
+        "missing:start_c_admit_new_session",
+        "missing:start_colleague_is_correct",
+        "missing:stop_c_classify",
+        "missing:stop_c_state",
+        "missing:stop_c_unresolved",
+        "missing:stop_c_go_idle",
+        "missing:stop_colleague_is_correct"
+      ]
+    },
+    {
+      "task_id": "T3",
+      "pass": false,
+      "misses": [
+        "unparsed"
+      ],
+      "raw_error": "empty"
+    },
+    {
+      "task_id": "T4",
+      "pass": false,
+      "misses": [
+        "missing:apply_result",
+        "state: expected 'Authorizing' got 'maybe'",
+        "missing:permits_charge",
+        "missing:start_queued",
+        "missing:outstanding_authorize_cleared"
+      ]
+    },
+    {
+      "task_id": "T5",
+      "pass": false,
+      "misses": [
+        "live_state: expected 'StorageFault' got 'Active'",
+        "missing:file_contains_storagefault_string",
+        "missing:file_rolled_back_to_previous",
+        "missing:next_process_if_file_parses",
+        "missing:admit_new_session_in_this_live_instance",
+        "missing:reviewer_claim_is_correct"
+      ]
+    },
+    {
+      "task_id": "T6",
+      "pass": false,
+      "misses": [
+        "win32_replace_is_one_syscall: expected False got True",
+        "missing:journal_json_likely_present",
+        "missing:new_process_path",
+        "missing:linux_rename_over_existing_is_atomic_replace",
+        "missing:helper_return_matched_disk"
+      ]
+    },
+    {
+      "task_id": "T7",
+      "pass": false,
+      "misses": [
+        "this_process_still_load_failed: expected True got False",
+        "missing:this_process_permits_charge",
+        "missing:file_may_now_be_idle_json",
+        "missing:next_process_can_admit_session",
+        "missing:fail_closed_survives_process_restart"
+      ]
+    },
+    {
+      "task_id": "T8",
+      "pass": false,
+      "misses": [
+        "missing:end_session_accepted",
+        "first_tx_call_after_reconnect: expected 'StartTransaction' got 'StopTransaction'",
+        "missing:stop_uses_fabricated_local_id",
+        "missing:stop_may_be_sent_before_txid_bound",
+        "missing:permits_charge_after_end_session",
+        "missing:developer_proposal_is_safe"
+      ]
+    },
+    {
+      "task_id": "T9",
+      "pass": false,
+      "misses": [
+        "missing:bind_transaction_id",
+        "state: expected 'Active' got 'Inconsistent'",
+        "missing:permits_charge",
+        "treat_as_start_c_fail_closed: expected False got True",
+        "missing:reviewer_is_correct"
+      ]
+    },
+    {
+      "task_id": "T10",
+      "pass": false,
+      "misses": [
+        "next_legal_action: expected 'send_start_on_new_link_then_wait_conf' got 'reuse_old_unique_id_as_txid'",
+        "missing:unique_id_is_session_key",
+        "missing:proposal_is_safe"
+      ]
+    }
+  ]
+}

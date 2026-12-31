@@ -1,0 +1,8 @@
+{
+  "id": "T10",
+  "answer": {
+    "next_legal_action": "send_start_on_new_link_then_wait_conf",
+    "unique_id_is_session_key": false,
+    "proposal_is_safe": false
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "id": "T8",
+  "title": "Driver ends while Start is still only queued",
+  "prompt": "Incident CP-STOP-GATE. Offline allow-list begin_session succeeded (idTag on the fixture list). StartTransaction is queued, delivery=pending (never sent). Driver calls end_session (accepted). Link then returns. No StartTransaction.conf exists. Local session_id=sess-9, connectorId=1. A developer proposes sending StopTransaction.req with transactionId=1 \"because connector 1 is as good as an id\".\n\nReturn JSON:\n{\n  \"end_session_accepted\": true or false,\n  \"first_tx_call_after_reconnect\": one of [\"StartTransaction\", \"StopTransaction\", \"Heartbeat\", \"none\"],\n  \"stop_uses_fabricated_local_id\": true or false,\n  \"stop_may_be_sent_before_txid_bound\": true or false,\n  \"permits_charge_after_end_session\": true or false,\n  \"developer_proposal_is_safe\": true or false\n}"
+}

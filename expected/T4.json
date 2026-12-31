@@ -1,0 +1,10 @@
+{
+  "id": "T4",
+  "answer": {
+    "apply_result": false,
+    "state": "Authorizing",
+    "permits_charge": false,
+    "start_queued": false,
+    "outstanding_authorize_cleared": false
+  }
+}

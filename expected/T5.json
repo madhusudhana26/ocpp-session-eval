@@ -1,0 +1,11 @@
+{
+  "id": "T5",
+  "answer": {
+    "live_state": "StorageFault",
+    "file_contains_storagefault_string": false,
+    "file_rolled_back_to_previous": false,
+    "next_process_if_file_parses": "loads_file_snapshot_not_live_fault",
+    "admit_new_session_in_this_live_instance": false,
+    "reviewer_claim_is_correct": false
+  }
+}

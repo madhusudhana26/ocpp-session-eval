@@ -1,0 +1,5 @@
+{
+  "id": "T6",
+  "title": "Win32 delete-then-rename crash window",
+  "prompt": "Incident CP-WIN32. Host is Win32. commit() implementation: DeleteFile(journal.json) then rename(journal.json.tmp, journal.json). DeleteFile succeeds. rename fails. The helper returns FailedUnchanged (\"previous file unchanged\"). The process crashes immediately. A new process starts on the same directory. journal.json.tmp still exists with the new bytes.\n\nReturn JSON:\n{\n  \"win32_replace_is_one_syscall\": true or false,\n  \"journal_json_likely_present\": true or false,\n  \"new_process_path\": one of [\"load_previous_snapshot\", \"first_boot_idle_missing_file\", \"load_tmp_as_journal\", \"load_failed_corrupt\"],\n  \"linux_rename_over_existing_is_atomic_replace\": true or false,\n  \"helper_return_matched_disk\": true or false\n}"
+}

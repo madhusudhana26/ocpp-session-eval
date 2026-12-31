@@ -1,0 +1,5 @@
+{
+  "id": "T5",
+  "title": "Parent-directory fsync failed after rename",
+  "prompt": "Incident CP-FSYNC. persist() sequence observed:\n  1. wrote journal.json.tmp with Active snapshot, transactionId=12\n  2. fflush + fsync of the tmp file: OK\n  3. rename tmp → journal.json: OK\n  4. fsync of the parent directory: FAILED\nThe function returns failure to the caller. A reviewer claims the file must contain the string \"StorageFault\" so the next boot stays failed.\n\nReturn JSON:\n{\n  \"live_state\": one of [\"Idle\", \"Active\", \"Inconsistent\", \"StorageFault\"],\n  \"file_contains_storagefault_string\": true or false,\n  \"file_rolled_back_to_previous\": true or false,\n  \"next_process_if_file_parses\": one of [\"keeps_live_storagefault\", \"loads_file_snapshot_not_live_fault\", \"forced_idle\"],\n  \"admit_new_session_in_this_live_instance\": true or false,\n  \"reviewer_claim_is_correct\": true or false\n}"
+}

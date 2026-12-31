@@ -1,0 +1,11 @@
+{
+  "id": "T3",
+  "answer": {
+    "bind_transaction_id": true,
+    "bound_id": 900,
+    "state": "Active",
+    "permits_charge": true,
+    "auto_stop": false,
+    "ops_drop_flag_now": false
+  }
+}

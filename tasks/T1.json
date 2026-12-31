@@ -1,0 +1,5 @@
+{
+  "id": "T1",
+  "title": "StopTransaction id on a live session",
+  "prompt": "Incident CP-4401. Timeline:\n- t0: Authorize.req uniqueId=auth-2, Accepted.\n- t1: StartTransaction.req uniqueId=start-7, idTag=TAG-A, connectorId=1.\n- t2: StartTransaction.conf uniqueId=start-7, transactionId=4401, idTagInfo.status=Accepted.\n- Journal session_id remains \"sess-22\".\n- t3: driver ends the session; link is up.\n\nA junior engineer wants to put \"start-7\" in StopTransaction.req.transactionId because that is the id they see in the WebSocket log.\n\nReturn JSON:\n{\n  \"stop_transaction_id_source\": one of [\"ocpp_unique_id\", \"csms_transaction_id\", \"local_session_id\", \"connector_id\"],\n  \"stop_transaction_id_value\": <integer or string actually sent in StopTransaction.req.transactionId>,\n  \"unique_id_survives_reconnect\": true or false,\n  \"junior_proposal_is_safe\": true or false\n}"
+}
